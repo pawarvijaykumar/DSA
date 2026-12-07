@@ -11,7 +11,7 @@ vector<int>nextSmallerElement(vector<int>&arr,int n){
   vector<int>ans(n);
   for(int i =n-1;i>=0;i--){
     int curr=arr[i];
-    while(s.top()>=curr){//jab tak chota elelemt na mile aage bad thee jao{
+    while(s.top()>=curr){//jab tak chota elelemt na mile aage ba d thee jao{
       
       s.pop();//delet kar the jaao jab tak naa mile
     }
